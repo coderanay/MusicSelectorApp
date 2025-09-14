@@ -1,0 +1,12 @@
+# Docker ignore file to reduce build context size
+node_modules
+npm-debug.log
+Dockerfile
+.dockerignore
+README.md
+.env.local
+.env
+.git
+.gitignore
+.next
+.vercel
